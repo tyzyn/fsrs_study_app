@@ -16,7 +16,7 @@ This app helps you study questions using spaced repetition - a learning techniqu
 1. Clone this repository
 2. Run the app:
    ```bash
-   docker-compose up
+   docker compose up
    ```
 
 That's it! The app will:
@@ -32,7 +32,7 @@ Access the application:
 ### Stop the app
 
 ```bash
-docker-compose down
+docker compose down
 ```
 
 ## Configuration
@@ -44,10 +44,3 @@ cp .env.example .env
 ```
 
 Then edit `QUESTION_FILE` to choose which question set to load (files are in `backend/data/`).
-
-## Tech Stack
-
-- **Backend**: FastAPI, SQLAlchemy, Python 3.12
-- **Frontend**: React 19
-- **Database**: SQLite
-- **Infrastructure**: Docker & Docker Compose
